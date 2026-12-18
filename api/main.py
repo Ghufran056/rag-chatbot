@@ -46,3 +46,8 @@ def chat(message: ChatRequest):
     return ChatResponse(
         answer=response
     )
+
+
+@app.get("/health")
+async def health():
+    return {"status": "ok"}
