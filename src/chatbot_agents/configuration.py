@@ -13,6 +13,6 @@ client = AsyncOpenAI(
 )
 
 model = OpenAIChatCompletionsModel(
-    model="perplexity/pplx-decider-v1.3:free",
+    model="nvidia/nemotron-3-ultra-550b-a55b:free",
     openai_client=client
 )
