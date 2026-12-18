@@ -13,6 +13,6 @@ client = AsyncOpenAI(
 )
 
 model = OpenAIChatCompletionsModel(
-    model="cohere/north-mini-code:free",
+    model="perplexity/pplx-decider-v1.3:free",
     openai_client=client
 )
