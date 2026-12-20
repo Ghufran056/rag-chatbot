@@ -13,6 +13,6 @@ client = AsyncOpenAI(
 )
 
 model = OpenAIChatCompletionsModel(
-    model="nvidia/nemotron-3-ultra-550b-a55b:free",
+    model=os.getenv("OPENROUTER_MODEL", "nvidia/nemotron-3.5-lightning:free"),
     openai_client=client
 )
